@@ -28,13 +28,13 @@ Divine Enchantments has **no required dependencies**. Everything below is option
 - **Enchantment Descriptions:** full tooltip integration via `enchantment.<modid>.<name>.desc`. Colored names (`Rune: Carnage` green, `Voodoo` red, `Ancient: Kratos Blades` yellow) are preserved.
 - **Potion Core:** `potioncore:extension` (Perpetual Crucible), `potioncore:solid_core` and `potioncore:weight` (Grounded Vanguard), `potioncore:vulnerable` (Breach), `potioncore:climb` (Arachnid Ascent), `potioncore:archery` (Archery), and the dynamic negative-effect pool (Gambler's Gambit).
 - **Better Survival:** nunchaku classification (Rune: Carnage), Education mutual exclusion (Riches), and the Range damage fix.
-- **SoManyEnchantments:** Adept scales Riches chance and XP; Rune: Arrow Piercing is incompatible with Pierceful; Strafe is incompatible with Feathered Draw.
+- **SoManyEnchantments:** Adept scales Riches chance and XP; Riches is incompatible with Advanced Looting and Advanced Mending; Rune: Arrow Piercing is incompatible with Pierceful; Strafe is incompatible with Feathered Draw.
 - **CollisionDamage:** Cushioned Shirt explicitly handles its `FLY_INTO_WALL` and collision damage sources.
 - **Dynamic Surroundings and sound-based targeting:** Dampening Strike and Quiet Chipping shrink the radius at which mobs can acquire the player as a target.
 - **Infernal Mobs:** Suregrip cancels and restores items dropped by Sticky/Thieving affixes.
 - **Spartan Weaponry & Spartan Shields:** weapon, shield, and crossbow classification support across all custom items.
 - **Lycanites Mobs:** ephemeral Aegis summoning (`Ally`, max 4 per player), projectile reflection (`Aperture`), anti-lift grounding (`Grounded Vanguard`), effect-only suppression (`Gyroscopic Plating`), Aphagia silencing (`Muzzle`), Decay infliction (`Necrotic Stasis`), Demon/Shadow detection (`Demonic Edge`), Paralysis from `Stagger`, Roa/Loch Ness gravity immunity (`Gargoyle Stance`), ore-spawn suppression (`Sober Chisel`), and boss classification.
-- **Rin's SoManyEnchantments:** Multishot / Splitshot trailing arrows, Advanced Mending mutual exclusion (`Headhunter`), Advanced Looting drop amplification (`Riches`), Strengthened Vitality mutual exclusion (`Gourmand's Vitality`).
+- **Rin's SoManyEnchantments:** Multishot / Splitshot trailing arrows, Advanced Mending mutual exclusion (`Headhunter`), Advanced Looting/Advanced Mending mutual exclusions (`Riches`), Strengthened Vitality mutual exclusion (`Gourmand's Vitality`). Adept still scales Riches chance and XP.
 - **Tough As Nails & Simple Difficulty:** body-temperature stabilization (`Thermal Foil`), parasite and Thirsty effect reduction from untreated water (`Desalination Mesh`), and hunger/thirst pause during stationary rest (`Metabolic Slumber`).
 - **ItemPhysic Full:** automatic walk-over collision pickup restoration with a direct inventory fallback (`Ground Sweep`).
 

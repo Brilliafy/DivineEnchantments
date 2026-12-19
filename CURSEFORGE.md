@@ -153,7 +153,7 @@ Optional integrations activate automatically when installed:
 - **Spartan Weaponry and Spartan Shields** - weapon, shield, and crossbow classification.
 - **Better Survival** - nunchaku support for Rune: Carnage and the Range damage fix.
 - **Crossbows Backport** - crossbow and bolt support.
-- **Rin's SoManyEnchantments** - Multishot and Splitshot synergy, Advanced Mending and Swifter Slashes incompatibilities, Advanced Looting synergy.
+- **Rin's SoManyEnchantments** - Multishot and Splitshot synergy, Advanced Looting/Advanced Mending and Swifter Slashes incompatibilities.
 - **Lycanites Mobs** - Ally summoning, projectile capture, Decay, Aphagia, Demon and Shadow detection, boss checks.
 - **Potion Core** - Extension, Solid Core, Weight, Vulnerability, Climbing, Trueshot, and curse interactions.
 - **Tough As Nails and Simple Difficulty** - temperature stabilization, clean-water infection reduction, hunger and thirst pause.
@@ -195,7 +195,7 @@ Config changes require a game restart. The full key list is in the <a href="http
 **Installation**
 
 1. Install Minecraft Forge 1.12.2 or Cleanroom.
-2. Drop `DivineEnchantments-1.12.2-1.0.16.jar` into the `mods` folder.
+2. Drop `DivineEnchantments-1.12.2-1.0.17.jar` into the `mods` folder.
 3. Install the same jar on the server.
 4. Launch the game.
 

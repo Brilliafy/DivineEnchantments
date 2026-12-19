@@ -62,7 +62,7 @@ Every enchantment has **JEI** information and **Enchantment Descriptions** suppo
 **Install**
 
 1. Install Minecraft Forge 1.12.2 or Cleanroom.
-2. Drop `DivineEnchantments-1.12.2-1.0.16.jar` into `mods/`.
+2. Drop `DivineEnchantments-1.12.2-1.0.17.jar` into `mods/`.
 3. Install the same jar on the server for multiplayer.
 4. Launch the game.
 
@@ -107,7 +107,7 @@ Every enchantment has **JEI** information and **Enchantment Descriptions** suppo
 | [Chainsaw](docs/Enchantments.md#chainsaw) | Sword / Axe / Polearm | III | Table · Lv 5-30 | Direct melee hits cause bleeding. Shovels and pickaxes are excluded. |
 | [Sacrificial](docs/Enchantments.md#sacrificial) | Melee | I | Table · Lv 10-30 | When held: +10% damage, attack speed, and movement speed; -10% max health and armor. |
 | [Webber](docs/Enchantments.md#webber) | Melee | II | Treasure | Swords break cobwebs instantly and hits have a 0.4%/0.8% chance to spawn a cobweb with spider sound. |
-| [Riches](docs/Enchantments.md#riches) | Melee | II | Table · Lv 20-30 | 10%/20% kill proc for 10x loot and boosted XP; bosses immune. Incompatible with Education. |
+| [Riches](docs/Enchantments.md#riches) | Melee | II | Table · Lv 20-30 | 10%/20% kill proc for 10x loot and boosted XP; bosses immune. Incompatible with Looting, Advanced Looting, Mending, Advanced Mending, and Education. |
 | [Gambler's Gambit](docs/Enchantments.md#gambler-s-gambit) | Melee | I | Table · Lv 30 | 25% chance per hit to inflict a random negative effect from vanilla, Potion Core, or any installed mod. |
 | [Breach](docs/Enchantments.md#breach) | Melee | IV | Table · Lv 10-30 | Each strike has a (20 * level)% chance to inflict Potion Core Vulnerability on the target for 15 seconds (300 ticks), and a (15 * level)% chance to… |
 | [Demonic Edge](docs/Enchantments.md#demonic-edge) | Melee | V | Table · Lv 5-30 | +2.5 damage per level against any mob that naturally spawns in the Nether, including modded Nether spawns. |
@@ -227,7 +227,7 @@ Every enchantment has **JEI** information and **Enchantment Descriptions** suppo
 
 - **Spartan Weaponry & Spartan Shields** - weapon, shield, and modded-crossbow classification.
 - **Better Survival** - nunchaku support for Rune: Carnage, Education incompatibility, and fixed Range arrow damage.
-- **Rin's SoManyEnchantments** - Adept synergy for Riches, Multishot/Splitshot synergy, Advanced Mending/Swifter Slashes/Education/Pierceful/Strafe incompatibilities, Advanced Looting synergy.
+- **Rin's SoManyEnchantments** - Adept synergy for Riches, Multishot/Splitshot synergy, Advanced Looting/Advanced Mending/Swifter Slashes/Education/Pierceful/Strafe incompatibilities.
 - **Lycanites Mobs** - Ally summoning, projectile capture, Decay, Aphagia, Demon/Shadow detection, boss checks.
 - **Potion Core** - Extension, Solid Core, Weight, Vulnerability, Climbing, Trueshot, and a dynamic negative-effect pool.
 - **Tough As Nails / Simple Difficulty** - temperature stabilization, clean-water infection reduction, hunger/thirst pause.
@@ -300,7 +300,7 @@ config/divineenchantments.cfg
 The jar is written to:
 
 ```text
-build/libs/DivineEnchantments-1.12.2-1.0.16.jar
+build/libs/DivineEnchantments-1.12.2-1.0.17.jar
 ```
 
 See [docs/Development.md](docs/Development.md) for the project layout and development notes.

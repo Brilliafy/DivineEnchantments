@@ -62,14 +62,14 @@ Complete list of all 71 Divine Enchantments, grouped by equipment type. For a qu
 - **Type**: Melee weapons (Swords, Axes, Spartan Weaponry)
 - **Max Level**: II
 - **Acquisition**: Enchanting Table (table level 20-30; tier unlocks: I at 20, II at 30).
-- **Incompatible With**: Education (`mujmajnkraftsbettersurvival:education`).
+- **Incompatible With**: Looting, Advanced Looting, Mending, Advanced Mending, Education (`mujmajnkraftsbettersurvival:education`).
 - **SoManyEnchantments Integration**: Adept increases the Riches proc chance and the XP payout.
 - **Description**: Killing a mob has a chance to trigger a loot and XP explosion:
   - Level I: 10% base chance; Level II: 20% base chance.
   - Bosses and boss-bar mobs are immune.
   - Adept adds +25% chance per level and adds +2 to the XP multiplier per level.
   - The loot multiplier is capped at 10x; Adept does not increase it.
-  - Stacks additively with vanilla Looting and SoManyEnchantments Advanced Looting.
+  - Compatible with SoManyEnchantments Adept, which increases the proc chance and XP payout.
 
 <a id="gambler-s-gambit"></a>
 

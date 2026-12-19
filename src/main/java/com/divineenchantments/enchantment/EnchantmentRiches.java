@@ -3,6 +3,7 @@ package com.divineenchantments.enchantment;
 import com.divineenchantments.util.ItemCheckHelper;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.enchantment.EnumEnchantmentType;
+import net.minecraft.init.Enchantments;
 import net.minecraft.inventory.EntityEquipmentSlot;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.ResourceLocation;
@@ -42,9 +43,18 @@ public class EnchantmentRiches extends DivineEnchantment {
         if (!super.canApplyTogether(other)) {
             return false;
         }
-        if (other != null) {
-            ResourceLocation name = other.getRegistryName();
-            if (name != null && "education".equals(name.getPath())) {
+        if (other == null) {
+            return true;
+        }
+        if (other == Enchantments.LOOTING || other == Enchantments.MENDING) {
+            return false;
+        }
+        ResourceLocation name = other.getRegistryName();
+        if (name != null) {
+            String path = name.getPath().toLowerCase();
+            if ("looting".equals(path) || "advancedlooting".equals(path)
+                    || "mending".equals(path) || "advancedmending".equals(path)
+                    || "education".equals(path)) {
                 return false;
             }
         }

@@ -5,7 +5,7 @@ import net.minecraft.enchantment.Enchantment;
 import net.minecraft.enchantment.EnumEnchantmentType;
 import net.minecraft.inventory.EntityEquipmentSlot;
 import net.minecraft.item.Item;
-import net.minecraft.item.ItemBow;
+import net.minecraft.item.ItemArmor;
 import net.minecraft.item.ItemHoe;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.ItemSword;
@@ -50,12 +50,15 @@ public class EnchantmentRoyalGuard extends DivineEnchantment {
         if (stack == null || stack.isEmpty()) {
             return false;
         }
+        if (ItemCheckHelper.isBowOrCrossbow(stack) || ItemCheckHelper.isShield(stack)) {
+            return false;
+        }
         Item item = stack.getItem();
-        if (item instanceof ItemBow) {
+        if (item instanceof ItemArmor) {
             return false;
         }
         return item instanceof ItemSword || item instanceof ItemTool || item instanceof ItemHoe
-                || ItemCheckHelper.isMeleeWeapon(stack) || item.isDamageable();
+                || ItemCheckHelper.isMeleeWeapon(stack);
     }
 
     @Override

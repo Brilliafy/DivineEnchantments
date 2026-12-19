@@ -40,7 +40,7 @@ public class EnchantmentGourmandsVitality extends DivineEnchantment {
         ResourceLocation reg = ench.getRegistryName();
         if (reg != null) {
             String path = reg.getPath().toLowerCase();
-            if (path.contains("strengthenedvitality") || path.contains("vitality")) {
+            if ("strengthenedvitality".equals(path.replace("_", ""))) {
                 return false;
             }
         }

@@ -29,4 +29,10 @@ public class EnchantmentSalvageLine extends DivineEnchantment {
         if (!com.divineenchantments.config.DivineConfig.isEnabled(this)) { return false; }
         return ItemCheckHelper.isFishingRod(stack);
     }
+
+    @Override
+    public boolean canApplyAtEnchantingTable(ItemStack stack) {
+        if (!com.divineenchantments.config.DivineConfig.isEnabled(this)) { return false; }
+        return canApply(stack);
+    }
 }

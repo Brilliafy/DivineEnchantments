@@ -29,4 +29,10 @@ public class EnchantmentDulledImpact extends DivineEnchantment {
         if (!com.divineenchantments.config.DivineConfig.isEnabled(this)) { return false; }
         return ItemCheckHelper.isBluntWeapon(stack);
     }
+
+    @Override
+    public boolean canApplyAtEnchantingTable(ItemStack stack) {
+        if (!com.divineenchantments.config.DivineConfig.isEnabled(this)) { return false; }
+        return canApply(stack);
+    }
 }

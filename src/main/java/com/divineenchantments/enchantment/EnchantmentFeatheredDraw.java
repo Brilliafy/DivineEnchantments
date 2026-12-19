@@ -32,6 +32,12 @@ public class EnchantmentFeatheredDraw extends DivineEnchantment {
     }
 
     @Override
+    public boolean canApplyAtEnchantingTable(ItemStack stack) {
+        if (!com.divineenchantments.config.DivineConfig.isEnabled(this)) { return false; }
+        return canApply(stack);
+    }
+
+    @Override
     public boolean canApplyTogether(Enchantment other) {
         if (!super.canApplyTogether(other)) {
             return false;

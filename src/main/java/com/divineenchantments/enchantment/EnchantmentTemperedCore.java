@@ -5,7 +5,9 @@ import net.minecraft.enchantment.Enchantment;
 import net.minecraft.enchantment.EnumEnchantmentType;
 import net.minecraft.inventory.EntityEquipmentSlot;
 import net.minecraft.item.Item;
+import net.minecraft.item.ItemHoe;
 import net.minecraft.item.ItemStack;
+import net.minecraft.item.ItemSword;
 import net.minecraft.item.ItemTool;
 
 public class EnchantmentTemperedCore extends DivineEnchantment {
@@ -31,7 +33,8 @@ public class EnchantmentTemperedCore extends DivineEnchantment {
         if (!com.divineenchantments.config.DivineConfig.isEnabled(this)) { return false; }
         if (stack == null || stack.isEmpty()) return false;
         Item item = stack.getItem();
-        return item instanceof ItemTool || ItemCheckHelper.isMeleeWeapon(stack) || stack.isItemStackDamageable();
+        return item instanceof ItemTool || item instanceof ItemSword || item instanceof ItemHoe
+                || ItemCheckHelper.isMeleeWeapon(stack);
     }
 
     @Override

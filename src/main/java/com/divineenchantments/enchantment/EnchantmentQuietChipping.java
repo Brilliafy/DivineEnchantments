@@ -29,4 +29,10 @@ public class EnchantmentQuietChipping extends DivineEnchantment {
         if (!com.divineenchantments.config.DivineConfig.isEnabled(this)) { return false; }
         return ItemCheckHelper.isPickaxeOrHammer(stack) || ItemCheckHelper.isAxe(stack);
     }
+
+    @Override
+    public boolean canApplyAtEnchantingTable(ItemStack stack) {
+        if (!com.divineenchantments.config.DivineConfig.isEnabled(this)) { return false; }
+        return canApply(stack);
+    }
 }

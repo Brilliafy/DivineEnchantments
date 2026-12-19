@@ -4,6 +4,7 @@ import com.divineenchantments.util.ItemCheckHelper;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.enchantment.EnumEnchantmentType;
 import net.minecraft.inventory.EntityEquipmentSlot;
+import net.minecraft.item.ItemHoe;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.ItemTool;
 
@@ -47,7 +48,7 @@ public class EnchantmentSuregrip extends DivineEnchantment {
             return false;
         }
         return ItemCheckHelper.isMeleeWeapon(stack) || ItemCheckHelper.isBowOrCrossbow(stack)
-                || stack.getItem() instanceof ItemTool;
+                || stack.getItem() instanceof ItemTool || stack.getItem() instanceof ItemHoe;
     }
 
     @Override
